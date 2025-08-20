@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Email Classifier Chrome Extension",
+  "version": "1.0",
+  "description": "Automatically classify incoming emails using AI and display categories in Gmail interface.",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "*://mail.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://mail.google.com/*"
+      ],
+      "js": [
+        "content/ui-components.js",
+        "content/gmail-injector.js"
+      ]
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Email Classifier"
+  },
+  "options_page": "options/options.html"
+}

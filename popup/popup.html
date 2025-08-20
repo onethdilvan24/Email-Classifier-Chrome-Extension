@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Email Classifier</title>
+  <link rel="stylesheet" type="text/css" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <h1>Email Classifier</h1>
+    <div class="status" id="status">Status: Loading...</div>
+  </div>
+  
+  <div class="stats" id="stats">
+    <div class="stat-item">
+      <span class="stat-label">Emails Classified:</span>
+      <span class="stat-value" id="emailCount">0</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-label">Storage Used:</span>
+      <span class="stat-value" id="storageUsed">0 KB</span>
+    </div>
+  </div>
+  
+  <div class="actions">
+    <button id="openOptions">Settings</button>
+    <button id="clearData">Clear Data</button>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
